@@ -1,0 +1,33 @@
+# MATLAB specific gitignore
+
+# Mat-files
+# You may want to uncomment the following line if your S1 and S2 signals are too large
+# for GitHub file size limits.
+# *.mat
+
+# Autosave and temporary files
+*.asv
+*.m~
+_*\
+
+# Simulink and compiled extensions
+slprj/
+sfprj/
+*.slxc
+*.mex*
+*.mexw32
+*.mexw64
+*.mexmaci64
+*.mexa64
+
+# User interface generated files
+*.fig
+
+# Local user configuration files
+*.settings
+xcuserdata/
+workspace/
+
+# OS generated files
+.DS_Store
+Thumbs.db
